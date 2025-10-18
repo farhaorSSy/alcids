@@ -1,0 +1,25 @@
+{
+    "name": "Donna Lee",
+    "age": 79,
+    "address": {
+        "street": "Merritt Summit",
+        "city": "West Anthonyburgh",
+        "state": "New Jersey",
+        "zip": "97721"
+    },
+    "contact": {
+        "phone": "+1-335-943-8330x16607",
+        "servicePhone": "800044447"
+    },
+    "birthday": "1946-25-04",
+    "ip": "161.240.128.222",
+    "foo": "bar",
+    "profile": {
+        "about": "Type follow organization last wall next back. Foreign laugh off. Each hot indeed hospital worry.\nSimply factor her. Others success sea people. What be then.",
+        "bio": "Clear production different city agency candidate. Simply use raise listen."
+    },
+    "currency": [
+        "BIF",
+        "Burundian franc"
+    ]
+}
