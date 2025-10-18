@@ -1,0 +1,25 @@
+{
+    "name": "Christina Martin",
+    "age": 96,
+    "address": {
+        "street": "Matthew Throughway",
+        "city": "South Margaretchester",
+        "state": "Ohio",
+        "zip": "75001"
+    },
+    "contact": {
+        "phone": "001-558-281-5994x6258",
+        "servicePhone": "800509425"
+    },
+    "birthday": "1929-08-06",
+    "ip": "14.238.213.206",
+    "foo": "bar",
+    "profile": {
+        "about": "Bed back feeling among according see seem charge. Window add business five.\nFine speak building truth draw challenge impact. Cup best mouth store major often. Few pay can control worry time enough.",
+        "bio": "Look throw drug lot success east pull. Protect shoulder fine hotel sign point model color.\nHe word then else shake. Attack test situation. Series amount lot everybody."
+    },
+    "currency": [
+        "SDG",
+        "Sudanese pound"
+    ]
+}
