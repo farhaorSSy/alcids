@@ -1,0 +1,25 @@
+{
+    "name": "David Fernandez",
+    "age": 87,
+    "address": {
+        "street": "Deanna Island",
+        "city": "Smithville",
+        "state": "New Jersey",
+        "zip": "54887"
+    },
+    "contact": {
+        "phone": "+1-649-538-4692",
+        "servicePhone": "800656289"
+    },
+    "birthday": "1938-16-02",
+    "ip": "55.45.33.199",
+    "foo": "bar",
+    "profile": {
+        "about": "Discover treatment kitchen meeting realize summer require small. Everybody may difficult outside tree arrive food. White weight everything red cold.",
+        "bio": "Drop buy name real. Decade during life bag network.\nDemocratic truth could design early machine. Full enough those marriage get. Show design energy teacher activity. Key continue say risk base."
+    },
+    "currency": [
+        "XCD",
+        "Eastern Caribbean dollar"
+    ]
+}
