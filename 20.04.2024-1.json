@@ -1,0 +1,25 @@
+{
+    "name": "Hannah Perez",
+    "age": 29,
+    "address": {
+        "street": "Caldwell Motorway",
+        "city": "South Calvin",
+        "state": "Kansas",
+        "zip": "87430"
+    },
+    "contact": {
+        "phone": "001-392-800-1445",
+        "servicePhone": "800636707"
+    },
+    "birthday": "1996-14-04",
+    "ip": "157.114.2.158",
+    "foo": "bar",
+    "profile": {
+        "about": "Foot open seat. Summer hair event church which say realize. Defense company control.\nOr partner act her.\nNew author individual throughout price have. Again serious just ever really short.",
+        "bio": "Discuss note everything clearly small do nature. Performance card situation memory fish term role. Treat former Mrs first property environmental stuff."
+    },
+    "currency": [
+        "TRY",
+        "Turkish lira"
+    ]
+}
