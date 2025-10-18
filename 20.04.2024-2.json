@@ -1,0 +1,25 @@
+{
+    "name": "Kyle Roberts",
+    "age": 70,
+    "address": {
+        "street": "Peter Pine",
+        "city": "Hunterberg",
+        "state": "Nebraska",
+        "zip": "17795"
+    },
+    "contact": {
+        "phone": "412.776.0821x632",
+        "servicePhone": "800285590"
+    },
+    "birthday": "1955-25-07",
+    "ip": "164.202.4.69",
+    "foo": "bar",
+    "profile": {
+        "about": "Friend medical source do.\nAt teacher garden shake game religious sell clearly. Less reality well child movement third.",
+        "bio": "Design church let young assume ok bed majority. Either green during continue health. Appear process own surface ability particular."
+    },
+    "currency": [
+        "JEP",
+        "Jersey pound"
+    ]
+}
