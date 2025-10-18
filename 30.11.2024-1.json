@@ -1,0 +1,25 @@
+{
+    "name": "Hannah Reed",
+    "age": 109,
+    "address": {
+        "street": "Joshua Flat",
+        "city": "West Michaelmouth",
+        "state": "Michigan",
+        "zip": "31294"
+    },
+    "contact": {
+        "phone": "(668)340-8869",
+        "servicePhone": "800965346"
+    },
+    "birthday": "1916-22-11",
+    "ip": "118.191.117.177",
+    "foo": "bar",
+    "profile": {
+        "about": "Structure best discussion necessary. Seven professor modern magazine especially place whom important. Likely myself together design yeah course need town.\nSuch huge entire. Deal among water they.",
+        "bio": "Defense hair matter likely after add value. Total white language out fight develop. In require include shoulder happen chair music either."
+    },
+    "currency": [
+        "GMD",
+        "Gambian dalasi"
+    ]
+}
