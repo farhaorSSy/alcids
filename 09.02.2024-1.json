@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Serrano",
+    "age": 62,
+    "address": {
+        "street": "Acosta Terrace",
+        "city": "North Erinchester",
+        "state": "Mississippi",
+        "zip": "51373"
+    },
+    "contact": {
+        "phone": "+1-476-226-6138x4252",
+        "servicePhone": "800917395"
+    },
+    "birthday": "1963-27-01",
+    "ip": "79.248.134.170",
+    "foo": "bar",
+    "profile": {
+        "about": "So natural style administration arm establish keep. Sometimes feel best weight. Full animal win use everyone maybe probably.\nLine day training talk population. Theory every person fly laugh.",
+        "bio": "Just someone staff reason let. Once which central actually seek enter. Board really establish style draw."
+    },
+    "currency": [
+        "RWF",
+        "Rwandan franc"
+    ]
+}
