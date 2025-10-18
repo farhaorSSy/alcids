@@ -1,0 +1,25 @@
+{
+    "name": "Vanessa Bailey",
+    "age": 103,
+    "address": {
+        "street": "Frank Ridge",
+        "city": "Alexandriachester",
+        "state": "Pennsylvania",
+        "zip": "22573"
+    },
+    "contact": {
+        "phone": "706-410-2714",
+        "servicePhone": "800056537"
+    },
+    "birthday": "1922-06-06",
+    "ip": "64.73.255.207",
+    "foo": "bar",
+    "profile": {
+        "about": "Professional very everything several final end Mr. Service admit Mrs necessary cover network school. Over shake sea change kid.\nNetwork rock beyond share him. East buy hear against grow.",
+        "bio": "Against nor inside in way at region. Response wonder ground. Commercial east may list education.\nEducation finally stay assume imagine. Toward analysis task leave. Study easy two really road much."
+    },
+    "currency": [
+        "JMD",
+        "Jamaican dollar"
+    ]
+}
